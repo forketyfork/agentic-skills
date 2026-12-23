@@ -37,7 +37,7 @@ Each plugin contains:
 1. `.claude-plugin/plugin.json` — manifest with `name`, `description`, `version`, and optionally `license`
 2. `skills/<skill-name>/SKILL.md` — YAML frontmatter (`name`, `description`) followed by the skill prompt in Markdown
 
-The `description` field in SKILL.md frontmatter determines when the skill activates. Refer to `~/.claude/skills/best-practices.md` for authoring guidelines.
+The `description` field in SKILL.md frontmatter determines when the skill activates.
 
 ## Writing Hooks-Module Plugins
 
