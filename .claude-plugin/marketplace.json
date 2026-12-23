@@ -43,6 +43,12 @@
       "description": "After a long turn, a reviewer pass flags above the prompt the one decision, risk, gap or concept you are likely to have missed, and learns from how you react.",
       "source": "./skills/blind-spots",
       "version": "0.2.0"
+    },
+    {
+      "name": "multifaceted-review",
+      "description": "Review a PR, branch, commit, or diff through eight parallel lenses (bugs, security, performance, architecture, gaps, tests, tech stack, reinvented wheels), then verify, deduplicate, and rank the findings. Each lens also runs standalone.",
+      "source": "./skills/multifaceted-review",
+      "version": "1.0.0"
     }
   ]
 }

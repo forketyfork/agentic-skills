@@ -1,0 +1,6 @@
+{
+  "name": "multifaceted-review",
+  "description": "Review a PR, branch, commit, or diff through eight parallel lenses (bugs, security, performance, architecture, gaps, tests, tech stack, reinvented wheels), then verify, deduplicate, and rank the findings. Each lens also runs standalone.",
+  "version": "1.0.0",
+  "license": "Apache-2.0"
+}

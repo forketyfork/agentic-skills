@@ -42,6 +42,12 @@ After a long turn, a reviewer pass looks for the one decision, risk, gap or conc
 
 Unlike the other plugins, this one is a hooks module (TypeScript function hooks), not a skill. See [its README](skills/blind-spots/README.md).
 
+### multifaceted-review
+
+Reviews a pull request, branch, commit, or diff through eight lenses that run in parallel: bugs, security, performance, architecture, gaps, tests, tech stack, and reinvented wheels. The orchestrator then verifies, deduplicates, and ranks the findings into one report. Each lens is also a skill of its own, and `/multifaceted-review:wheeler` is a shorthand for the reinvented-wheels lens.
+
+Activates when you ask Claude for a thorough or multi-angle code review, or for a review from one of these angles. A full review starts eight subagents. The bugs lens refers to the `superpowers:systematic-debugging` skill, which this plugin does not include.
+
 ## Installation
 
 In Claude Code:
@@ -54,6 +60,7 @@ In Claude Code:
 /plugin install managing-github@agentic-skills
 /plugin install walkthrough@agentic-skills
 /plugin install blind-spots@agentic-skills
+/plugin install multifaceted-review@agentic-skills
 ```
 
 ## License
