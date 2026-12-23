@@ -29,6 +29,7 @@ skills/
 - **managing-github** — Interacts with GitHub via the gh CLI: issues, PRs, review threads, comments, and search.
 - **walkthrough** — Authors and revises inline code and diff walkthroughs in IntelliJ IDEA via the walkthrough-plugin MCP tools.
 - **blind-spots** — A hooks-module plugin: after a long turn, a tool-less fork of the session reviews it and flags one missed decision, risk, gap or concept in a banner above the prompt; how the user reacts adjusts how often it reviews and what it raises.
+- **multifaceted-review** — Reviews a change through eight parallel lenses and consolidates the findings. Nine skills and the `wheeler` command share one plugin because every lens reads `../multifaceted-review/reference/protocol.md`.
 
 ## Writing Skills
 
